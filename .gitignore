@@ -1,0 +1,21 @@
+# Secrets and local env
+.env
+
+# Local output and working copies
+output/
+queue/local/
+
+# Accidental key or credential material
+*RecoveryKey*
+*recovery-password*
+*.bek
+*.pfx
+*.key
+*.pem
+
+# Editors and OS
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
